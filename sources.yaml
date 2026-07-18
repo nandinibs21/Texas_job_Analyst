@@ -1,0 +1,8 @@
+greenhouse_boards:
+  - board_token: andurilindustries
+    company: Anduril Industries
+    enabled: true
+
+lever_sites: []
+
+ashby_boards: []

@@ -1,0 +1,146 @@
+project:
+  name: Texas Analyst Job Finder
+  timezone: America/Chicago
+
+search:
+  locations:
+    - Texas
+
+  broad_search_terms:
+    - Data Analyst
+    - Senior Data Analyst
+    - Junior Data Analyst
+    - Business Analyst
+    - Senior Business Analyst
+    - Junior Business Analyst
+    - Business Systems Analyst
+    - Business Intelligence Analyst
+    - BI Analyst
+    - Reporting Analyst
+    - Power BI Developer
+    - Power BI Analyst
+    - Tableau Developer
+    - Tableau Analyst
+    - Product Analyst
+    - Operations Analyst
+    - Analytics Engineer
+    - Data Visualization Analyst
+    - Visualization Analyst
+    - Dashboard Analyst
+    - SQL Analyst
+    - Data Quality Analyst
+    - Data Governance Analyst
+    - Healthcare Data Analyst
+    - Clinical Data Analyst
+    - Bio Analyst
+    - Biomedical Data Analyst
+    - Life Sciences Data Analyst
+    - Insurance Data Analyst
+    - Financial Data Analyst
+    - Marketing Data Analyst
+    - Sales Data Analyst
+    - Supply Chain Analyst
+    - Insights Analyst
+    - Decision Support Analyst
+    - ETL Analyst
+    - Master Data Analyst
+    - Workforce Analyst
+    - Revenue Analyst
+    - Pricing Analyst
+    - Risk Analyst
+    - Claims Analyst
+    - Systems Analyst
+    - Functional Analyst
+    - Technical Business Analyst
+    - Business Intelligence Developer
+    - Analytics Consultant
+
+  role_keywords:
+    - data analyst
+    - senior data analyst
+    - junior data analyst
+    - business analyst
+    - senior business analyst
+    - junior business analyst
+    - business systems analyst
+    - business data analyst
+    - bi analyst
+    - business intelligence analyst
+    - reporting analyst
+    - reporting developer
+    - power bi developer
+    - power bi analyst
+    - tableau developer
+    - tableau analyst
+    - analytics engineer
+    - product analyst
+    - operations analyst
+    - data visualization analyst
+    - visualization analyst
+    - analytics visualization
+    - dashboard analyst
+    - sql analyst
+    - data quality analyst
+    - data governance analyst
+    - healthcare data analyst
+    - clinical data analyst
+    - bio analyst
+    - biomedical data analyst
+    - life sciences data analyst
+    - insurance data analyst
+    - financial data analyst
+    - marketing data analyst
+    - sales data analyst
+    - supply chain analyst
+    - decision support analyst
+    - master data analyst
+    - etl analyst
+    - insights analyst
+    - workforce analyst
+    - revenue analyst
+    - pricing analyst
+    - risk analyst
+    - claims analyst
+    - systems analyst
+    - functional analyst
+    - technical business analyst
+    - business intelligence developer
+    - analytics consultant
+
+  excluded_title_keywords:
+    - director
+    - vice president
+    - vp
+    - head of
+    - chief
+    - internship
+    - intern
+    - active clearance
+    - security clearance
+    - top secret
+    - ts/sci
+    - polygraph
+    - commission only
+    - unpaid
+
+  max_age_hours: 720
+  results_per_search: 1000
+  include_us_remote: true
+
+jobspy:
+  enabled: true
+  sites:
+    - linkedin
+
+direct_sources:
+  enabled: false
+  registry_path: sources.yaml
+
+files:
+  master_resume_pdf: input/MasterResume.pdf
+  data_analyst_resume_docx: input/Data Analyst_RN_Master.docx
+  referrals_csv: input/linkedin_connections.csv
+
+output:
+  excel_path: output/Texas_Analyst_Jobs.xlsx
+  database_path: data/jobs.db

@@ -1,0 +1,32 @@
+# Python virtual environment
+.venv/
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+# Secrets, credentials, and local machine configuration
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secrets*
+*token*
+*.local.yaml
+*.local.yml
+
+# Logs
+logs/
+*.log
+
+# Generated output
+output/*.xlsx
+~$*.xlsx
+data/*.db
+
+# Personal / sensitive input files
+# (input/linkedin_connections_template.csv is intentionally NOT excluded — it's a safe template)
+input/linkedin_connections.csv
+input/*.pdf
+input/*.docx
